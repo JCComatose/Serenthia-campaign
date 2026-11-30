@@ -22,7 +22,7 @@ To be left alone in his chair. He collects old-world tech and lights up for it.
 - He claims the safe's code is his birthday, and that he forgot his birthday.
 
 ## Relationship to the party
-Met in [[The Station and the Volcano]]. Not an enemy.
+Met in [[The Station and the Volcano]] (Session 16). The party dealt with the Hunt at his station and he's their friend now. He's waiting for them to come back from the volcano.
 
 ## Buys old-world tech
 He buys any old-world tech the party brings him, such as radios and TVs, for 50 gp each, any time they come back with some.

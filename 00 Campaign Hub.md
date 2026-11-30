@@ -1,6 +1,6 @@
 ---
 type: hub
-updated: 2026-10-10
+updated: 2026-11-30
 tags: [hub]
 ---
 # Serenthia Campaign Hub
@@ -9,8 +9,8 @@ Start here. This note says where the campaign stands right now. Update it after 
 ## Where things stand
 - **Sessions played:** about 15, in six arcs (see [[Session Log]]).
 - **Current arc:** [[Arc 6 - Frozen Serenthia]].
-- **Last scene:** the party has just come up from frozen [[Serenthia]] onto the ice sheet. [[William (Charlie)|Charlie]] is gone, taken by [[Rael]], who asked over the walkie talkie to meet at a waystation three hours northwest at midday tomorrow.
-- **Next session:** the road north, the unseelie outpost and the volcano (script being written).
+- **Last scene (Session 16):** the party dealt with the [[Unseelie Hunt]] at [[Hollis's Gas Station]], befriended [[Hollis]] (he's waiting for them to come back), and outran a dune centipede on the road. They are arriving at the base of the volcano.
+- **Next session:** the volcano, from "The crater" in [[The Station and the Volcano]].
 
 ## What the party decided
 The party chose not to go to [[Rael]]'s meeting and told him over the walkie talkie to take care of Charlie. The volcano is about to erupt, so they are heading straight for the unseelie resupply outpost two days north to learn what they can about the volcano, then rushing on to the volcano itself. They know Scott's father is alive and searching for Scott in the [[Arid Expanse]]. The next session is being planned in the "Plan outpost and volcano arc" thread.
@@ -21,7 +21,8 @@ The party chose not to go to [[Rael]]'s meeting and told him over the walkie tal
 ## Where everyone is
 | Who | Where |
 | --- | --- |
-| The party | Leaving the ice sheet above Serenthia, heading north to the outpost |
+| The party | Arriving at the base of the volcano |
+| [[Hollis]] | [[Hollis's Gas Station]], waiting for the party to come back |
 | [[William (Charlie)]] | With Rael, heading to the waystation |
 | [[Rael]] | Three hours northwest, en route to the waystation |
 | Scott's father | Walking toward [[Tajir]] from Serenthia |

@@ -3,8 +3,10 @@ type: script
 tags: [arc-7, outpost, volcano]
 ---
 # The Station and the Volcano
-%% Draft, built scene by scene with jesse. Scene 4 (the road to the volcano and the tribe's camp) is still being planned.
-Sounds not made yet are plain text. %%
+%% Built scene by scene with jesse. Sounds not made yet are plain text. %%
+
+> [!secret] Where play stopped
+> Played through the centipede chase (Session 16, noted 2026-11-30). The gas station is done and [[Hollis]] is now the party's friend, waiting for them to come back from the volcano. Pick up at [[#The crater]]: the party is arriving at the base of the volcano.
 
 The party is level 7: [[Helena]], [[Jornt]], [[Aluinius]] and [[Scott]], plus a guest player's hitchhiker for this one session. They left [[William (Charlie)|Charlie]] with [[Rael]] and chose the volcano. No clock this session: the crew makes it in time.
 
@@ -603,9 +605,14 @@ Either way, [[#Aelarion on the summit|Aelarion arrives]] at the end:
 
 [[Aelarion Frostbound]] closed the portal from the fey side, just as his letter promised. Only the front half of the [[#Half-risen Magma Tortoise|tortoise]] made it through. It is pinned in the crater wall, it can't move, and it's furious.
 
-**Aelarion steps out** of the collapsing portal a moment later and fights the tortoise alongside everyone else:
-- At initiative 0 each round, he deals 25 cold damage to the tortoise. Its lava crust freezes and cracks where he hits, so the next attack against it this round has advantage.
-- He never takes the killing blow. If his damage would drop it, it stays at 1 HP, and he steps back: "Finish it."
+**Aelarion steps out** of the collapsing portal at initiative 0 in the first round. He does one thing, it nearly kills him, and he's gone:
+
+> [!read-aloud] The Long Winter
+> A figure tears free of the dying portal in a storm of snow: tall, pale, wrapped in white fur. He doesn't look at you. He runs up the tortoise's neck as it rears, drives a blade of ice into its burning skull, and winter pours out of him. Frost races across the shell, the glow in every seam goes dark, and the beast's scream turns to a crackle. Then the crust splits. Magma bursts out of the cracks he made and swallows him. He staggers out of the steam burned black down one side, his cloak on fire. He looks at you, just once. "South," he rasps. "The black circle, if you want this war over." Then he's gone in a swirl of snow.
+
+- **What it does to the tortoise:** 60 cold damage, and its crust freezes solid. For the rest of the fight its AC is 16 instead of 20, and Magma Breath recharges only on a 6.
+- **What it does to him:** he's badly burned and Fey Steps away. He takes no further part in the fight.
+- **After that,** it's the party and whoever came with them against the tortoise. If the Hunt is with them, they keep fighting it.
 - When the tortoise falls, the mountain goes quiet. With the portal closed, the eruption chokes off.
 
 #### Half-risen Magma Tortoise
@@ -645,10 +652,12 @@ actions:
   - name: "Magma Breath (Recharge 5-6)"
     desc: "The tortoise exhales molten rock and steam in a 60-foot cone. Each creature in that area must make a DC 18 Constitution saving throw, taking 8d6 fire damage on a failed save, or half as much on a successful one."
 ```
-%% Dragon turtle with half the hit points and half the damage, about 30 a round (jesse: it should be rough, they have Aelarion and the Hunt with them). Fire immune because it came out of a volcano. %%
+%% Dragon turtle with half the hit points and half the damage, about 30 a round (jesse: it should be rough). Fire immune because it came out of a volcano. After Aelarion's strike it has about 110 HP left at AC 16, which five level 7s can finish in a few rounds. %%
 
 ### Aelarion on the summit
-All the endings meet here, with Aelarion standing on the rim and the Hunt around him.
+**If they stopped the ritual,** both endings meet here, with Aelarion standing on the rim and the Hunt around him.
+
+**If the ritual completed,** he's already gone (see [[#If the ritual completes]]). Skip the read-aloud below. When the tortoise falls, the captain calls off the Hunt on his orders: "He said let you go." His last word to them was the black circle, so the trap below still stands.
 
 > [!read-aloud] Aelarion Frostbound
 > Frost spreads from his boots across the black rock, and the steam of the crater turns to snow around him. He is tall, pale and unhurried, wrapped in a cloak of white fur, with a hunter's bow across his back. He looks at each of you in turn, as if he's counting, and then he smiles. "So you're the ones who keep getting in my way."
@@ -660,7 +669,9 @@ All the endings meet here, with Aelarion standing on the rim and the Hunt around
 > - What waits on the other side: not decided yet.
 > - If they attack him, see below.
 
-**If they attack him:** he can kill the whole party in two rounds, and the Hunt around him joins in. He would rather not, because he needs them alive to walk through his portal. He fights for real for one round, marking whoever struck first as his quarry. When the first character drops, he stops: "That is what I could have done. Go south." If they keep fighting after that, he stops holding back, and a total party kill is on the table. His legendary resistances also make him hard to pin with a spell, so a lucky Hold Person won't end this.
+**If they attack him:** he could kill the whole party, but he won't. He needs them alive to walk through his portal. He pins attackers in ice with Frozen Heart and Hunt's End instead of cutting them down, and a character he drops is left at 0 HP, not finished off. Once he's made his point, or the moment he takes real damage, he Fey Steps away in a swirl of snow: "Go south." The Hunt pulls back with him.
+
+He only fights to kill if they put themselves somewhere truly reckless, like following him through a portal or cornering him after he's offered them the way out. His legendary resistances make him hard to pin with a spell, so a lucky Hold Person won't end this.
 
 #### Aelarion Frostbound
 ```statblock
@@ -715,7 +726,7 @@ legendary_actions:
   - name: "Frozen Heart (Costs 2 Actions)"
     desc: "One creature Aelarion can see within 60 feet must make a DC 19 Constitution saving throw. On a failed save, it takes 4d8 cold damage and is restrained by frost until the end of its next turn. On a successful save, it takes half as much damage and isn't restrained."
 ```
-%% About 100 damage a round to his quarry before legendary actions, against five level 7s with around 55 HP each. This is a CR 17 fight (18,000 XP) against a party whose deadly line is 8,500: he wins. His 25 cold a round against the tortoise is him holding back while the portal collapses behind him. %%
+%% About 100 damage a round to his quarry before legendary actions, against five level 7s with around 55 HP each. CR 17 (18,000 XP) against a party whose deadly line is 8,500. jesse (2026-11-30): he isn't the one who kills the party unless they put themselves in a really dumb situation. %%
 
 ## Still to decide
 - The tribe's name (jesse calls them the sun clan; offered: Sunbound, Children of Noon, Ashborn). "The Sunspeaker" is the priest's title; his own name isn't decided.

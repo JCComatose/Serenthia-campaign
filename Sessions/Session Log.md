@@ -17,4 +17,4 @@ About 15 sessions have been played, grouped into six arcs. Notes per session wer
 ## Sessions from here on
 | # | Date | Title | Notes |
 | --- | --- | --- | --- |
-| 16 | | | |
+| 16 | before 2026-11-30 | [[The Station and the Volcano]], part 1 | Cleared the Hunt out of [[Hollis's Gas Station]] and made a friend of [[Hollis]], who is waiting for them to come back. Outran the dune centipede. Stopped at the base of the volcano. |
